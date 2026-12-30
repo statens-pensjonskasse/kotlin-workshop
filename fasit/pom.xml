@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>no.spk.workshop.kotlin</groupId>
+        <artifactId>kotlin-workshop-parent</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>kotlin-workshop-fasit</artifactId>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>oppgave-01</module>
+        <module>oppgave-02</module>
+        <module>oppgave-03</module>
+        <module>oppgave-04</module>
+        <module>oppgave-05</module>
+        <module>oppgave-06</module>
+        <module>oppgave-07</module>
+        <module>oppgave-08</module>
+        <module>oppgave-09</module>
+        <module>oppgave-10</module>
+        <module>oppgave-11</module>
+        <module>oppgave-12</module>
+        <module>oppgave-13</module>
+    </modules>
+</project>
